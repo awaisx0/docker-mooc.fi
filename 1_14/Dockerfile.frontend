@@ -1,1 +1,4 @@
-# use here COPY 1_12 .
+FROM ubuntu:24.04
+
+COPY 1_12 .
+
