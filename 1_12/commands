@@ -1,2 +1,2 @@
-docker build -t frontend
-docker run -p 5001:5001 frontend
+docker build -t react-frontend .
+docker run -p 5001:5001 react-frontend
