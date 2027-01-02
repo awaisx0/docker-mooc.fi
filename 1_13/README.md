@@ -14,7 +14,7 @@ Run `go build`. It will generate a binary named "server"
 
 Run tests with `go test ./...`.
 
-# Execute project #
+# Execute project
 
 Execute the file e.g. `./server`.
 
